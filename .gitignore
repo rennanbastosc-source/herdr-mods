@@ -1,0 +1,4 @@
+# Gerado pelo Herdr (gpui-shell) a cada execução; ele mesmo pede para não versionar.
+gpui-kit.d.ts
+__pycache__/
+.DS_Store
